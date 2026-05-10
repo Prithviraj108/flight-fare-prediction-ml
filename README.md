@@ -118,7 +118,7 @@ After running the notebook, two files are downloaded:
 
 ## 🙋 Author
 
-<!-- Add your name and links here -->
+Prithviraj
 
 ---
 
